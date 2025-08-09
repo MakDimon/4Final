@@ -1,7 +1,7 @@
 package daysteps
 
 import (
-	"4Final/internal/spentcalories"
+	"github.com/Yandex-Practicum/tracker/spentcalories"
 	"fmt"
 	"log"
 	"strconv"
